@@ -2,6 +2,7 @@ const Emname = prompt(" Enter the Employee Name ");
 const age = prompt("Enter the Age");
 const EmployeeEmail=prompt(" Enter the Email Address ");
 
+
 function Employee(name, age , EmployeeEmail)
 {
 
@@ -18,5 +19,6 @@ function Employee(name, age , EmployeeEmail)
     console.log("Your Email :" + EmployeeEmail)
 
 }
+
 //call in the function in the console
 //Employee(Emname, age ,EmployeeEmail);
